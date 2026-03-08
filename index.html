@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Walelign Getinet | Full Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: #fff;
+            line-height: 1.6;
+            /* የጀርባ ምስል እዚህ ጋር ተጨምሯል */
+            background-image: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.85)), url('DSC_5740.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            background-color: #262a0f; /* ምስሉ እስኪመጣ የሚታይ ቀለም */
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 8%;
+            background: rgba(17, 24, 39, 0.9);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .hero {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            padding: 80px 8%;
+            min-height: 80vh;
+        }
+
+        .hero-text { flex: 1; min-width: 280px; }
+        .hero-text h2 { font-size: 48px; margin-bottom: 20px; text-shadow: 2px 2px 10px rgba(0,0,0,0.5); }
+        .hero-text span { color: #38bdf8; }
+        
+        .btn {
+            padding: 12px 28px;
+            background: #38bdf8;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            margin-right: 10px;
+            margin-top: 15px;
+            transition: .3s;
+            color: #fff;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn:hover { background: #0ea5e9; transform: scale(1.05); }
+
+        .hero img {
+            width: 350px;
+            border-radius: 20px;
+            box-shadow: 0 0 30px rgba(56, 189, 248, .4);
+            border: 3px solid rgba(56, 189, 248, 0.3);
+        }
+
+        section { padding: 80px 8%; }
+        .section-title { text-align: center; margin-bottom: 50px; font-size: 34px; color: #38bdf8; }
+
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+        
+        .card {
+            background: rgba(31, 41, 55, 0.7); /* ግልጽ (Transparent) ካርድ */
+            background-image:url(IMG_20250819_172447.jpg );
+            padding: 30px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px); /* የጀርባውን ምስል በትንሹ ብዥ የሚያደርግ ውበት */
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: .3s;
+        }
+
+        .card:hover { transform: translateY(-10px); background: rgba(51, 65, 85, 0.9); border-color: #38bdf8; }
+
+        .contact-info { text-align: center; background: rgba(17, 24, 39, 0.6); padding: 40px; border-radius: 20px; }
+
+        footer { text-align: center; padding: 30px; background: rgba(17, 24, 39, 0.9); }
+
+        @media(max-width:768px) { 
+            .hero { flex-direction: column; text-align: center; }
+            .hero-text h2 { font-size: 32px; }
+            .hero img { width: 100%; max-width: 300px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="DSC_5719.jpg" width="70px" style="border-radius: 50%; border: 2px solid #38bdf8;" alt="Walelign Profile">
+    <nav>
+        <a href="#about" style="color:white; text-decoration:none; margin-left:20px;">About</a>
+        <a href="#skills" style="color:white; text-decoration:none; margin-left:20px;">Skills</a>
+        <a href="#contact" style="color:white; text-decoration:none; margin-left:20px;">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h2>Hello, I'm <span>Walelign Getinet</span></h2>
+        <p>I am a detail-oriented Data Entry and Database Management Specialist with strong knowledge in SQL and MySQL[cite: 6]. I served 9.3 years in the Ethiopian National Defense Forces  and I'm a graduate in Web Development and Administration[cite: 7].</p>
+        <a href="Walelign_Getinet_Professional_CV_Updated.pdf" target="_blank" class="btn">Download CV</a>
+        <a href="Cover Letter2.docx" target="_blank" class="btn" style="background: #10b981;">Cover Letter</a>
+    </div>
+    <img src="DSC_5725.jpg" alt="Walelign Graduation">
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="card" style="max-width: 800px; margin: 0 auto; text-align: center;">
+        <p>I am a disciplined and dedicated professional with over 9 years of military service, specializing in communication systems and special forces[cite: 65, 79]. Currently, I am applying my focus and analytical skills to Web Development and Database Administration to deliver high-quality digital results[cite: 8, 80].</p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Database Management</h3>
+            <p>Expert in SQL query writing (SELECT, INSERT, UPDATE, DELETE) and MySQL database maintenance[cite: 10, 11].</p>
+        </div>
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>Skilled in HTML, CSS, and JavaScript fundamentals to create responsive web solutions[cite: 15, 82].</p>
+        </div>
+        <div class="card">
+            <h3>Military Expertise</h3>
+            <p>Specialized in military communication systems and crisis response in high-pressure environments[cite: 70, 71].</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="contact-info">
+        <h2 class="section-title">Get In Touch</h2>
+        <p>📧 Email: mulusewugetenet99@gmail.com [cite: 4]</p>
+        <p>📞 Phone: +251 921 790 278 [cite: 3]</p>
+        <p>📍 Location: Addis Ababa, Ethiopia [cite: 2]</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Walelign Getinet | Web Developer & Database Specialist</p>
+</footer>
+
+</body>
+</html>
